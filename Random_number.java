@@ -8,7 +8,7 @@ class play {
   }
 
   void check() {
-    Scanner sc = new Scanner(System.in);
+    Scaner sc = new Scanner(System.in);
     int t = 5,x=0,found=0;
     int num = 1 + (int) (100 * Math.random());
     //System.out.println("num:" + num);
@@ -25,13 +25,13 @@ class play {
         } else if (m < num) {
           System.out.println("You have guessed lesser number\n");
         } else {
-          System.out.println("You have guessed greater number\n");
+          System.out.pritln("You have guessed greater number\n");
         }
       } else {
         try {
           throw new Exception("NUMBER GREATER THAN 100 ");
 
-        } catch (Exception e) {
+        } catch (Excepion e) {
           System.out.println(e);
           break;
         }
