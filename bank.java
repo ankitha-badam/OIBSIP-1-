@@ -3,7 +3,7 @@ class demo{
 	String name,pass;
 	double balance;
 	demo(String name1,String pass1,double xx1){
-		this.name=name1;
+		this.name=nme1;
 		this.pass=pass1;
 		this.balance=xx1;
 	}
@@ -13,7 +13,7 @@ class demo{
   balance=balance+xx;
  }
 
- void withdraw(double xx){
+ void witdraw(double xx){
   if(xx>balance){
    System.out.println("Amount exceeded to withdraw");
   }
@@ -24,7 +24,7 @@ class demo{
  }
 }
 class bank{
- public static void main(String args[]){
+ pubic static void main(String args[]){
   Scanner sc=new Scanner(System.in);
   System.out.println("enter number of users");
   int m=sc.nextInt();
