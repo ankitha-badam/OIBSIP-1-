@@ -8,7 +8,7 @@ class play {
   }
 
   void chek() {
-    Scar sc = new Scanner(System.in);
+    Scanner sc = new Scanner(System.in);
     int t = 5,x=0,found=0;
     int num = 1 + (int) (100 * Math.random());
     //System.out.println("num:" + num);
@@ -39,7 +39,7 @@ class play {
     }
 
     if (found!=0) {
-      System.out.pritln("-------You have Guessed Correct Number------");
+      System.out.println("-------You have Guessed Correct Number------");
       System.out.println("******Score******");
 	  System.out.println(count);
 	  //points based on no.of attempts

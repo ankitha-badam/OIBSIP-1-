@@ -3,29 +3,29 @@ class demo{
 	String name,pass;
 	double balance;
 	demo(String name1,String pass1,double xx1){
-		this.name=nme1;
+		this.name=name1;
 		this.pass=pass1;
 		this.balance=xx1;
 	}
 
-  void deposit(double xx){
+  void depost(double xx){
   System.out.println("Amount Deposited");
   balance=balance+xx;
  }
 
- void witdraw(double xx){
+ void withdraw(double xx){
   if(xx>balance){
    System.out.println("Amount exceeded to withdraw");
   }
-  else{
-   System.out.println("Amount withdrawn");
+  els{
+   System.out.printn("Amount withdrawn");
    balance=balance-xx;
   }
  }
 }
 class bank{
- pubic static void main(String args[]){
-  Scanner sc=new Scanner(System.in);
+ public staic void main(String args[]){
+  Scanner sc=ne Scanner(System.in);
   System.out.println("enter number of users");
   int m=sc.nextInt();
   demo[] x=new demo[m];
