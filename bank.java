@@ -13,7 +13,7 @@ class demo{
   balance=balance+xx;
  }
 
- void withdraw(double xx){
+ void withraw(double xx){
   if(xx>balance){
    System.out.println("Amount exceeded to withdraw");
   }
